@@ -1,0 +1,301 @@
+nome,idade,cargo,turno,reclamacao,nota
+Tiago,39,Analista,Tarde,Sem reclamações,7
+Jéssica,27,Gerente,Manhã,Porção pequena,1
+Patrícia,53,Gerente,Tarde,Comida fria,8
+Letícia,20,Supervisor,Tarde,Salgado demais,9
+Gustavo,44,Coordenador,Noite,Falta de opções saudáveis,7
+Gustavo,46,Gerente,Noite,Fila grande,2
+Carlos,33,Supervisor,Manhã,Falta de opções saudáveis,2
+Camila,46,Supervisor,Noite,Salgado demais,3
+Ricardo,41,Estagiário,Manhã,Sem reclamações,5
+Gustavo,20,Analista,Manhã,Porção pequena,7
+Diego,27,Supervisor,Manhã,Sem reclamações,3
+Eduardo,37,Analista,Tarde,Demora no atendimento,4
+Bruno,57,Gerente,Tarde,Salgado demais,3
+Ricardo,25,Gerente,Manhã,Comida fria,5
+Carlos,35,Supervisor,Tarde,Salgado demais,7
+Fernanda,34,Estagiário,Tarde,Fila grande,2
+Ricardo,19,Estagiário,Noite,Salgado demais,6
+Camila,56,Analista,Manhã,Fila grande,4
+Carlos,43,Analista,Manhã,Fila grande,7
+Bruno,51,Estagiário,Manhã,Porção pequena,5
+Lucas,22,Coordenador,Noite,Salgado demais,3
+Clara,19,Gerente,Noite,Pouca variedade,1
+João,38,Supervisor,Tarde,Demora no atendimento,2
+Clara,25,Gerente,Manhã,Comida fria,3
+Aline,46,Analista,Tarde,Sem reclamações,10
+Bruno,33,Estagiário,Tarde,Temperatura alta,10
+Gustavo,49,Gerente,Manhã,Temperatura alta,9
+Clara,30,Supervisor,Noite,Salgado demais,2
+Aline,41,Estagiário,Tarde,Salgado demais,7
+Paula,37,Gerente,Manhã,Demora no atendimento,8
+João,60,Gerente,Noite,Demora no atendimento,1
+Diego,35,Analista,Noite,Porção pequena,4
+Lucas,46,Supervisor,Manhã,Porção pequena,6
+Clara,55,Assistente,Tarde,Comida fria,6
+Patrícia,47,Assistente,Manhã,Temperatura alta,7
+Carlos,36,Supervisor,Noite,Porção pequena,3
+Paula,46,Gerente,Tarde,Demora no atendimento,7
+Camila,37,Coordenador,Tarde,Porção pequena,3
+Bruno,27,Supervisor,Manhã,Fila grande,1
+Carlos,59,Supervisor,Manhã,Fila grande,9
+Letícia,45,Gerente,Tarde,Salgado demais,2
+Camila,56,Analista,Noite,Sem reclamações,1
+Eduardo,43,Coordenador,Noite,Sem reclamações,10
+Eduardo,27,Assistente,Manhã,Fila grande,10
+Ana,26,Estagiário,Noite,Falta de opções saudáveis,6
+Rafael,51,Supervisor,Tarde,Sem reclamações,9
+Aline,32,Analista,Manhã,Demora no atendimento,2
+Eduardo,33,Estagiário,Noite,Pouca variedade,3
+Tiago,24,Estagiário,Noite,Fila grande,8
+Ricardo,30,Supervisor,Manhã,Comida fria,8
+Ricardo,57,Analista,Noite,Pouca variedade,9
+Patrícia,42,Analista,Tarde,Falta de opções saudáveis,7
+Rafael,24,Estagiário,Manhã,Falta de opções saudáveis,5
+Patrícia,31,Estagiário,Tarde,Temperatura alta,5
+Rafael,43,Coordenador,Manhã,Porção pequena,6
+João,26,Analista,Manhã,Comida fria,4
+Carlos,48,Coordenador,Tarde,Temperatura alta,8
+Lucas,34,Gerente,Tarde,Fila grande,9
+João,59,Estagiário,Noite,Falta de opções saudáveis,9
+Paula,27,Estagiário,Noite,Salgado demais,3
+Ricardo,22,Estagiário,Noite,Porção pequena,10
+Gustavo,54,Supervisor,Tarde,Falta de opções saudáveis,9
+Carlos,21,Estagiário,Manhã,Falta de opções saudáveis,8
+Ana,42,Analista,Tarde,Demora no atendimento,7
+Eduardo,59,Supervisor,Manhã,Falta de opções saudáveis,1
+Paula,38,Estagiário,Noite,Sem reclamações,6
+Letícia,42,Assistente,Manhã,Demora no atendimento,8
+Patrícia,30,Estagiário,Noite,Falta de opções saudáveis,5
+Carlos,48,Supervisor,Manhã,Salgado demais,2
+Patrícia,43,Coordenador,Noite,Temperatura alta,10
+Lucas,29,Coordenador,Noite,Porção pequena,6
+Diego,40,Coordenador,Tarde,Fila grande,5
+Fernanda,38,Analista,Noite,Pouca variedade,5
+Jéssica,37,Analista,Manhã,Comida fria,2
+Ana,29,Coordenador,Noite,Salgado demais,7
+Clara,57,Assistente,Noite,Falta de opções saudáveis,2
+Jéssica,33,Analista,Tarde,Falta de opções saudáveis,3
+Letícia,30,Assistente,Noite,Falta de opções saudáveis,4
+Eduardo,60,Supervisor,Manhã,Comida fria,4
+Jéssica,38,Gerente,Tarde,Demora no atendimento,2
+Mariana,44,Coordenador,Tarde,Fila grande,4
+Clara,46,Supervisor,Tarde,Sem reclamações,6
+Gustavo,55,Gerente,Noite,Temperatura alta,8
+Diego,52,Supervisor,Tarde,Pouca variedade,7
+Jéssica,49,Assistente,Noite,Fila grande,1
+Jéssica,53,Gerente,Manhã,Comida fria,2
+Eduardo,33,Gerente,Manhã,Temperatura alta,8
+Rafael,58,Analista,Manhã,Temperatura alta,1
+Fernanda,37,Estagiário,Manhã,Temperatura alta,1
+Eduardo,48,Supervisor,Tarde,Salgado demais,6
+Patrícia,30,Coordenador,Tarde,Porção pequena,9
+Clara,33,Gerente,Tarde,Comida fria,6
+João,28,Analista,Manhã,Temperatura alta,5
+Camila,38,Supervisor,Manhã,Temperatura alta,9
+Lucas,56,Coordenador,Tarde,Falta de opções saudáveis,7
+Clara,24,Supervisor,Noite,Falta de opções saudáveis,8
+Diego,36,Estagiário,Noite,Temperatura alta,6
+Ana,48,Gerente,Manhã,Falta de opções saudáveis,1
+Camila,45,Supervisor,Tarde,Demora no atendimento,9
+João,38,Coordenador,Tarde,Falta de opções saudáveis,2
+Camila,38,Assistente,Manhã,Falta de opções saudáveis,9
+Patrícia,59,Supervisor,Tarde,Sem reclamações,3
+João,60,Analista,Manhã,Comida fria,2
+Jéssica,22,Coordenador,Tarde,Fila grande,10
+Paula,20,Analista,Noite,Sem reclamações,2
+Jéssica,41,Gerente,Noite,Pouca variedade,10
+João,39,Estagiário,Tarde,Falta de opções saudáveis,5
+Camila,49,Coordenador,Noite,Sem reclamações,9
+Lucas,43,Estagiário,Noite,Pouca variedade,4
+Patrícia,51,Assistente,Tarde,Fila grande,1
+João,36,Analista,Tarde,Pouca variedade,1
+Mariana,29,Analista,Tarde,Porção pequena,4
+João,46,Supervisor,Noite,Porção pequena,7
+Ana,59,Supervisor,Noite,Falta de opções saudáveis,10
+Ana,26,Coordenador,Manhã,Falta de opções saudáveis,3
+Gustavo,27,Coordenador,Manhã,Sem reclamações,4
+Mariana,35,Estagiário,Tarde,Falta de opções saudáveis,10
+Letícia,44,Supervisor,Tarde,Porção pequena,2
+Eduardo,53,Estagiário,Tarde,Demora no atendimento,4
+Gustavo,33,Supervisor,Tarde,Pouca variedade,6
+Bruno,49,Analista,Manhã,Salgado demais,5
+João,18,Coordenador,Noite,Comida fria,9
+Aline,41,Coordenador,Tarde,Salgado demais,1
+Rafael,26,Estagiário,Tarde,Sem reclamações,1
+Aline,18,Supervisor,Manhã,Porção pequena,4
+Camila,27,Assistente,Noite,Comida fria,7
+Patrícia,36,Coordenador,Manhã,Demora no atendimento,4
+Letícia,36,Assistente,Noite,Sem reclamações,5
+Ricardo,59,Gerente,Noite,Pouca variedade,2
+Tiago,29,Coordenador,Manhã,Falta de opções saudáveis,3
+Letícia,43,Estagiário,Noite,Fila grande,2
+Rafael,42,Assistente,Manhã,Sem reclamações,1
+Eduardo,60,Estagiário,Noite,Sem reclamações,8
+Camila,20,Coordenador,Tarde,Fila grande,6
+Carlos,26,Assistente,Manhã,Sem reclamações,5
+Camila,31,Analista,Noite,Sem reclamações,9
+Patrícia,23,Assistente,Tarde,Porção pequena,1
+Ana,36,Assistente,Tarde,Porção pequena,3
+João,25,Supervisor,Manhã,Fila grande,7
+Tiago,46,Gerente,Noite,Demora no atendimento,10
+Ricardo,51,Analista,Tarde,Demora no atendimento,1
+Letícia,26,Gerente,Manhã,Porção pequena,2
+Ricardo,39,Assistente,Tarde,Temperatura alta,2
+Clara,19,Assistente,Manhã,Demora no atendimento,10
+Diego,36,Estagiário,Noite,Salgado demais,7
+Gustavo,18,Gerente,Tarde,Porção pequena,8
+João,59,Supervisor,Noite,Fila grande,3
+Tiago,32,Coordenador,Noite,Comida fria,6
+Fernanda,43,Analista,Tarde,Falta de opções saudáveis,9
+Rafael,27,Estagiário,Manhã,Pouca variedade,9
+Paula,21,Coordenador,Tarde,Comida fria,9
+Letícia,35,Coordenador,Noite,Pouca variedade,7
+Lucas,19,Supervisor,Tarde,Temperatura alta,5
+Mariana,32,Estagiário,Manhã,Fila grande,3
+Fernanda,60,Analista,Manhã,Fila grande,4
+Rafael,44,Supervisor,Noite,Porção pequena,5
+Mariana,25,Gerente,Tarde,Salgado demais,3
+Rafael,22,Analista,Noite,Porção pequena,10
+Mariana,42,Gerente,Tarde,Falta de opções saudáveis,6
+Aline,29,Assistente,Tarde,Pouca variedade,2
+Letícia,50,Estagiário,Noite,Temperatura alta,9
+Aline,55,Supervisor,Tarde,Porção pequena,6
+Aline,36,Assistente,Noite,Comida fria,5
+Tiago,40,Gerente,Noite,Sem reclamações,9
+Bruno,56,Supervisor,Manhã,Comida fria,6
+Paula,53,Coordenador,Manhã,Pouca variedade,3
+Tiago,18,Analista,Tarde,Comida fria,4
+Carlos,19,Supervisor,Manhã,Pouca variedade,1
+Bruno,36,Assistente,Noite,Fila grande,2
+Fernanda,56,Analista,Noite,Temperatura alta,4
+Bruno,39,Gerente,Manhã,Sem reclamações,4
+Patrícia,57,Gerente,Manhã,Porção pequena,7
+Ana,46,Coordenador,Tarde,Sem reclamações,1
+Carlos,45,Analista,Tarde,Porção pequena,7
+Rafael,21,Coordenador,Manhã,Temperatura alta,8
+Ricardo,47,Analista,Noite,Temperatura alta,1
+Paula,54,Coordenador,Noite,Porção pequena,10
+Camila,33,Estagiário,Manhã,Pouca variedade,2
+Clara,42,Analista,Manhã,Sem reclamações,5
+Eduardo,25,Estagiário,Tarde,Comida fria,6
+Lucas,19,Coordenador,Noite,Sem reclamações,6
+Tiago,28,Assistente,Manhã,Falta de opções saudáveis,7
+Lucas,41,Supervisor,Noite,Temperatura alta,9
+Ana,21,Coordenador,Tarde,Temperatura alta,1
+Paula,28,Analista,Tarde,Falta de opções saudáveis,4
+Bruno,30,Assistente,Tarde,Salgado demais,7
+Paula,42,Gerente,Manhã,Falta de opções saudáveis,8
+Ana,28,Estagiário,Tarde,Sem reclamações,4
+Fernanda,45,Coordenador,Manhã,Temperatura alta,5
+Mariana,37,Supervisor,Noite,Temperatura alta,4
+Fernanda,20,Gerente,Noite,Salgado demais,10
+Patrícia,23,Assistente,Manhã,Falta de opções saudáveis,8
+Diego,26,Assistente,Manhã,Fila grande,9
+Rafael,52,Estagiário,Tarde,Salgado demais,5
+João,51,Supervisor,Noite,Porção pequena,2
+Ricardo,47,Coordenador,Noite,Temperatura alta,2
+Jéssica,21,Supervisor,Noite,Comida fria,7
+Patrícia,52,Assistente,Noite,Salgado demais,5
+Ana,19,Analista,Manhã,Falta de opções saudáveis,6
+Clara,40,Supervisor,Tarde,Demora no atendimento,8
+Jéssica,52,Supervisor,Noite,Salgado demais,5
+Patrícia,23,Assistente,Noite,Comida fria,8
+Letícia,46,Assistente,Tarde,Porção pequena,3
+Gustavo,54,Coordenador,Manhã,Salgado demais,8
+Mariana,29,Gerente,Tarde,Salgado demais,4
+Diego,21,Coordenador,Manhã,Falta de opções saudáveis,8
+Rafael,23,Estagiário,Manhã,Comida fria,8
+Lucas,37,Analista,Noite,Comida fria,1
+Diego,54,Supervisor,Noite,Comida fria,10
+Fernanda,49,Analista,Tarde,Pouca variedade,8
+Aline,48,Coordenador,Noite,Porção pequena,6
+João,22,Coordenador,Tarde,Porção pequena,8
+Patrícia,33,Coordenador,Noite,Sem reclamações,2
+Gustavo,47,Assistente,Tarde,Demora no atendimento,7
+Ana,41,Gerente,Manhã,Comida fria,5
+Patrícia,29,Supervisor,Manhã,Pouca variedade,9
+Ricardo,29,Gerente,Noite,Porção pequena,4
+Mariana,53,Analista,Manhã,Temperatura alta,7
+Camila,37,Gerente,Manhã,Sem reclamações,5
+Diego,35,Coordenador,Noite,Temperatura alta,3
+Mariana,59,Gerente,Noite,Falta de opções saudáveis,2
+Gustavo,44,Analista,Tarde,Salgado demais,8
+Aline,33,Assistente,Noite,Sem reclamações,6
+Fernanda,18,Coordenador,Manhã,Porção pequena,6
+Paula,55,Estagiário,Noite,Falta de opções saudáveis,10
+Ana,46,Assistente,Tarde,Demora no atendimento,6
+Diego,21,Analista,Noite,Pouca variedade,10
+Fernanda,45,Coordenador,Tarde,Demora no atendimento,4
+Mariana,56,Analista,Manhã,Temperatura alta,3
+Carlos,50,Analista,Manhã,Pouca variedade,9
+Clara,54,Gerente,Tarde,Temperatura alta,1
+Tiago,44,Coordenador,Noite,Comida fria,1
+Clara,29,Assistente,Noite,Demora no atendimento,6
+Clara,43,Assistente,Tarde,Pouca variedade,7
+Letícia,21,Coordenador,Noite,Comida fria,7
+Ricardo,57,Gerente,Tarde,Porção pequena,9
+Ana,50,Supervisor,Noite,Porção pequena,3
+Letícia,60,Supervisor,Noite,Pouca variedade,9
+Patrícia,50,Supervisor,Noite,Fila grande,10
+Jéssica,45,Estagiário,Manhã,Falta de opções saudáveis,1
+Lucas,28,Estagiário,Manhã,Salgado demais,2
+Rafael,53,Estagiário,Manhã,Comida fria,4
+Fernanda,45,Estagiário,Manhã,Sem reclamações,1
+Lucas,40,Analista,Noite,Salgado demais,6
+Diego,23,Estagiário,Tarde,Demora no atendimento,9
+Patrícia,20,Analista,Noite,Demora no atendimento,8
+Lucas,43,Assistente,Manhã,Fila grande,5
+Mariana,59,Analista,Manhã,Demora no atendimento,10
+Diego,43,Assistente,Noite,Pouca variedade,5
+Bruno,45,Analista,Noite,Comida fria,5
+João,56,Estagiário,Manhã,Comida fria,5
+Aline,43,Gerente,Noite,Pouca variedade,9
+Bruno,39,Supervisor,Noite,Porção pequena,8
+Fernanda,59,Analista,Tarde,Porção pequena,7
+Letícia,41,Coordenador,Manhã,Comida fria,10
+Mariana,26,Gerente,Noite,Demora no atendimento,5
+Bruno,37,Estagiário,Noite,Salgado demais,7
+Eduardo,60,Coordenador,Tarde,Temperatura alta,10
+Camila,21,Analista,Tarde,Comida fria,9
+Clara,27,Gerente,Noite,Fila grande,5
+João,26,Estagiário,Tarde,Sem reclamações,6
+Ana,38,Supervisor,Tarde,Falta de opções saudáveis,10
+Aline,49,Gerente,Tarde,Fila grande,6
+Letícia,21,Gerente,Noite,Comida fria,7
+Aline,22,Coordenador,Manhã,Pouca variedade,9
+Mariana,29,Estagiário,Manhã,Pouca variedade,8
+Jéssica,39,Supervisor,Manhã,Demora no atendimento,10
+Eduardo,59,Gerente,Manhã,Falta de opções saudáveis,1
+Diego,49,Estagiário,Tarde,Porção pequena,7
+Tiago,36,Coordenador,Tarde,Pouca variedade,4
+Bruno,40,Assistente,Manhã,Pouca variedade,7
+Rafael,59,Gerente,Manhã,Fila grande,9
+Letícia,56,Gerente,Manhã,Pouca variedade,5
+Gustavo,26,Coordenador,Manhã,Comida fria,3
+Rafael,30,Estagiário,Manhã,Sem reclamações,7
+Fernanda,56,Gerente,Manhã,Temperatura alta,1
+Carlos,58,Analista,Tarde,Sem reclamações,8
+Letícia,42,Gerente,Noite,Salgado demais,6
+Letícia,45,Gerente,Manhã,Porção pequena,6
+Carlos,58,Gerente,Noite,Porção pequena,9
+Letícia,20,Supervisor,Manhã,Sem reclamações,4
+Lucas,23,Estagiário,Noite,Pouca variedade,5
+Aline,56,Assistente,Manhã,Sem reclamações,9
+Tiago,40,Gerente,Tarde,Salgado demais,8
+Gustavo,38,Assistente,Manhã,Demora no atendimento,9
+Carlos,20,Coordenador,Manhã,Demora no atendimento,1
+Mariana,51,Estagiário,Tarde,Salgado demais,10
+Clara,60,Gerente,Manhã,Comida fria,4
+Gustavo,30,Estagiário,Manhã,Temperatura alta,5
+Bruno,34,Assistente,Tarde,Comida fria,7
+Clara,38,Analista,Manhã,Salgado demais,4
+Paula,21,Coordenador,Tarde,Pouca variedade,1
+Rafael,58,Gerente,Manhã,Pouca variedade,8
+Gustavo,42,Supervisor,Noite,Pouca variedade,2
+Eduardo,50,Coordenador,Manhã,Fila grande,5
+Tiago,28,Coordenador,Noite,Falta de opções saudáveis,10
+Jéssica,30,Gerente,Manhã,Falta de opções saudáveis,2
+Diego,50,Supervisor,Manhã,Fila grande,2
+Fernanda,54,Analista,Tarde,Fila grande,2
+Tiago,55,Coordenador,Tarde,Pouca variedade,7
